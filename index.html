@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="da">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Gratis og enkel SEO-kontrol til coaches i Danmark.">
+  <title>SEO-tjek for coaches i Danmark</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <p class="eyebrow">Gratis SEO-værktøj</p>
+      <h1>SEO-tjek for coaches</h1>
+      <p class="intro">Kontrollér de vigtigste tekster på en side, før du udgiver den. Alt bliver i din browser.</p>
+    </header>
+
+    <form id="seo-form" class="panel">
+      <label for="page-url">Sidens URL</label>
+      <input id="page-url" name="page-url" type="url" placeholder="https://ditwebsite.dk/coaching">
+
+      <label for="keyword">Primært søgeord</label>
+      <input id="keyword" name="keyword" type="text" placeholder="fx stress coach København">
+
+      <label for="title">SEO-titel</label>
+      <input id="title" name="title" type="text" placeholder="Stress coach i København | Dit navn">
+      <div class="counter"><span id="title-count">0</span>/60 tegn</div>
+
+      <label for="description">Meta description</label>
+      <textarea id="description" name="description" rows="3" placeholder="Beskriv siden og fortæl, hvorfor en potentiel klient skal klikke."></textarea>
+      <div class="counter"><span id="description-count">0</span>/160 tegn</div>
+
+      <label for="heading">Sidens H1-overskrift</label>
+      <input id="heading" name="heading" type="text" placeholder="Stress coaching i København">
+
+      <button type="submit">Tjek min side</button>
+    </form>
+
+    <section id="results" class="panel results" hidden aria-live="polite">
+      <div class="score-row">
+        <h2>Dit resultat</h2>
+        <strong id="score">0/100</strong>
+      </div>
+      <ul id="checks"></ul>
+    </section>
+
+    <footer>
+      <p>Værktøjet giver en enkel vejledning — ikke en garanti for placeringer i Google.</p>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
